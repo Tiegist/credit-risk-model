@@ -1,0 +1,38 @@
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+scikit-learn==1.4.0
+
+# Feature Engineering
+xverse==0.1.2
+
+# Machine Learning
+xgboost==2.0.3
+lightgbm==4.1.0
+
+# Model Tracking
+mlflow==2.10.1
+
+# API
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+
+# Testing
+pytest==7.4.4
+pytest-cov==4.1.0
+
+# Linting
+flake8==7.0.0
+black==24.1.1
+
+# Jupyter
+jupyter==1.0.0
+notebook==7.0.6
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Utilities
+python-docx==1.1.0
+
+
